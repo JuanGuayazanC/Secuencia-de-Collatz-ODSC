@@ -45,6 +45,8 @@ Escuela Colombiana de Ingeniería Julio Garavito 
 
 ## ⚙️ Tecnologías
 
+![MARIE_Assembly](https://img.shields.io/badge/MARIE_Assembly-444444?style=flat-square) ![ARM_Assembly](https://img.shields.io/badge/ARM_Assembly-0091BD?style=flat-square&logo=arm&logoColor=white)
+
 * Lenguaje(s): `MARIE Assembly`, `ARM Assembly`
 * Herramientas:
 
